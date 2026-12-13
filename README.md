@@ -1,9 +1,5 @@
 <p align="center">
-  <img src="https://herocreative.de/images/hero-creative-studio-logo.webp?v=2" alt="Hero Creative Studio" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/github/downloads/Hero-Creative-Studio/screenshot-basic/total?logo=github" alt="Downloads" />
+  <img src="https://img.shields.io/github/downloads/mattibat/screenshot-basic/total?logo=github" alt="Downloads" />
 </p>
 
 As a sign of our commitment to supporting FiveM server owners, we fork and improve well-known but poorly maintained repositories and release them for free. Enjoy the scripts, and feel free to contribute yourself. If you find any bugs or have ideas for improvements, please let us know!
